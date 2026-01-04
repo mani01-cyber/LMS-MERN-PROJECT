@@ -1,0 +1,275 @@
+.planner-header {
+  margin-bottom: 32px;
+}
+
+.planner-header h1 {
+  color: #333;
+  font-size: 32px;
+}
+
+.planner-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #e1e8ed;
+}
+
+.planner-tabs button {
+  padding: 12px 24px;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: -2px;
+}
+
+.planner-tabs button:hover {
+  color: #667eea;
+}
+
+.planner-tabs button.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.planner-section {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 32px;
+  margin-bottom: 48px;
+}
+
+.section-form {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+  position: sticky;
+  top: 20px;
+}
+
+.section-form h2 {
+  color: #333;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.section-list {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-list h2 {
+  color: #333;
+  margin-bottom: 24px;
+  font-size: 24px;
+}
+
+.empty-message {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+  font-size: 16px;
+}
+
+.items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.item-card {
+  background: #f5f7fa;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  transition: all 0.3s ease;
+  border-left: 4px solid #667eea;
+}
+
+.item-card.completed {
+  background: #e8f5e9;
+  border-left-color: #28a745;
+  opacity: 0.8;
+}
+
+.item-card.event-card {
+  border-left-color: #ff9800;
+}
+
+.item-card:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transform: translateX(4px);
+}
+
+.item-content {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+
+.item-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.item-details {
+  flex: 1;
+}
+
+.item-details h3 {
+  color: #333;
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.item-card.completed .item-details h3 {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.item-details p {
+  color: #666;
+  margin: 0 0 8px 0;
+  line-height: 1.5;
+}
+
+.item-date {
+  display: inline-block;
+  font-size: 14px;
+  color: #888;
+  background: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  margin-top: 8px;
+}
+
+.event-date {
+  background: #fff3e0;
+  color: #f57c00;
+  font-weight: 500;
+}
+
+.btn-delete {
+  background: transparent;
+  border: none;
+  color: #dc3545;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 0;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-delete:hover {
+  background: #fee;
+  transform: scale(1.1);
+}
+
+.documents-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.document-card {
+  background: #f5f7fa;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.document-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.document-icon {
+  font-size: 48px;
+  text-align: center;
+}
+
+.document-info {
+  flex: 1;
+}
+
+.document-info h3 {
+  color: #333;
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  word-break: break-word;
+}
+
+.document-info p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 8px 0;
+  line-height: 1.4;
+}
+
+.document-meta {
+  display: block;
+  font-size: 12px;
+  color: #888;
+  margin-top: 8px;
+}
+
+.document-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.btn-sm {
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+@media (max-width: 1024px) {
+  .planner-section {
+    grid-template-columns: 1fr;
+  }
+
+  .section-form {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .planner-tabs {
+    flex-wrap: wrap;
+  }
+
+  .planner-tabs button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+
+  .documents-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
