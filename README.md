@@ -105,7 +105,5 @@ The frontend will run on `http://localhost:3000`
 - Track personal learning progress
 - Mark lessons as completed
 
-## License
 
-ISC
 
